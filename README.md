@@ -23,6 +23,28 @@ This plugin uses the yolov8s.pt model.
  * 
  * 
 
+
+# Scrypted YOLO PIR Plugin
+
+Triggers YOLO AI object detection from PIR/motion events.
+
+Features:
+- Uses local YOLO inference
+- No cloud AI subscription
+- Supports:
+  - Person
+  - Vehicle
+  - Animal
+  - Unknown object
+- Pushover notifications
+- Configurable sounds/priorities
+
+Requirements:
+- Scrypted
+- YOLO server container
+- Python Ultralytics YOLO
+
+
 ## npm commands
 
  * npm run build
