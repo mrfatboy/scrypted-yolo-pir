@@ -1,0 +1,48 @@
+{
+   "name": "@scrypted/yolo-pir",
+   "description": "YOLO PIR AI detection plugin for Scrypted",
+   "files": [
+    "assets/yolo/yolo-worker.py",
+    "assets/yolo/yolov8s.pt"
+],
+   "scripts": {
+      "scrypted-setup-project": "scrypted-setup-project",
+      "prescrypted-setup-project": "scrypted-package-json",
+      "build": "scrypted-webpack",
+      "preprepublishOnly": "scrypted-changelog",
+      "prepublishOnly": "NODE_ENV=production scrypted-webpack",
+      "prescrypted-vscode-launch": "scrypted-webpack",
+      "scrypted-vscode-launch": "scrypted-deploy-debug",
+      "scrypted-deploy-debug": "scrypted-deploy-debug",
+      "scrypted-debug": "scrypted-debug",
+      "scrypted-deploy": "scrypted-deploy",
+      "scrypted-changelog": "scrypted-changelog",
+      "scrypted-package-json": "scrypted-package-json",
+      "scrypted-readme": "scrypted-readme"
+   },
+   "keywords": [
+      "scrypted",
+      "plugin",
+      "yolo",
+      "ai",
+      "camera",
+      "motion"
+   ],
+"scrypted": {
+   "name": "YOLO PIR Plugin",
+   "type": "MixinProvider",
+   "interfaces": [
+      "MixinProvider",
+      "Settings"
+   ]
+},
+
+   "dependencies": {
+      "@types/node": "^16.6.1"
+   },
+   "devDependencies": {
+      "@scrypted/common": "file:../../common",
+      "@scrypted/sdk": "file:../../sdk"
+   },
+   "version": "0.1.0"
+}

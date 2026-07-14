@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  yolo-server:
+    image: ultralytics/ultralytics:latest
+    container_name: yolo-server
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - /home/sysadmin/Docker/yolo:/usr/src/app
+    ipc: host
+    # Installs the dependencies first, then boots your server
+    command: >
+      bash -c "pip install --no-cache-dir fastapi uvicorn python-multipart && 
+      python3 /usr/src/app/server.py --port 8000 --host 0.0.0.0"
+
